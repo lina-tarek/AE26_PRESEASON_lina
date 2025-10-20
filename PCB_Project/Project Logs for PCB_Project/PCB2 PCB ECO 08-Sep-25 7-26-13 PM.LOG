@@ -1,0 +1,6 @@
+Change Physical Footprint: Designator=C1 Old Footprint=Cap-TH New Footprint=Cap-TH
+Change Physical Footprint: Designator=C2 Old Footprint=Cap-TH New Footprint=Cap-TH
+Change Physical Footprint: Designator=J1 Old Footprint=Term Block New Footprint=Term Block
+Change Physical Footprint: Designator=L1 Old Footprint=LED-5mm New Footprint=LED-5mm
+Change Physical Footprint: Designator=R1 Old Footprint=Res-TH New Footprint=Res-TH
+Change Physical Footprint: Designator=U1 Old Footprint=LM7805 New Footprint=LM7805
